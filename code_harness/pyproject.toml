@@ -1,0 +1,44 @@
+[tool.poetry]
+name = "code-harness"
+version = "0.1.0"
+description = "Build-time harness — Planner/Generator/Evaluator triad for writing and maintaining the Job Bot codebase"
+authors = []
+license = "MIT"
+package-mode = false
+
+[tool.poetry.dependencies]
+python = "^3.11"
+pydantic = "^2.0"
+httpx = "^0.28.0"
+python-dotenv = "^1.0"
+openai = "^1.0"
+tiktoken = "^0.7"
+click = "^8.1"
+structlog = "^24.0"
+pyyaml = "^6.0"
+
+[tool.poetry.group.dev.dependencies]
+ruff = "^0.6"
+mypy = "^1.11"
+pytest = ">=8.0"
+pytest-asyncio = ">=0.24"
+pytest-httpx = ">=0.30"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.ruff]
+target-version = "py311"
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "N", "W", "UP"]
+
+[tool.mypy]
+python_version = "3.11"
+strict = true
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]

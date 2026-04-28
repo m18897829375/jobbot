@@ -1,0 +1,734 @@
+- generic [active] [ref=e1]:
+  - link "欢迎进入 百度一下，你就知道，盲人用户进入读屏幕模式请按快捷键Ctrl加Alt加R；阅读详细操作说明请按快捷键Ctrl加Alt加问号键。":
+    - /url: javascript:void(0)
+  - generic [ref=e2]:
+    - generic [ref=e4]:
+      - generic [ref=e5]:
+        - generic:
+          - link "到百度首页" [ref=e6] [cursor=pointer]:
+            - /url: /
+            - img "到百度首页" [ref=e7]
+          - generic [ref=e10]:
+            - textbox [ref=e12]: playwright
+            - generic [ref=e14]:
+              - generic [ref=e15]:
+                - img [ref=e17] [cursor=pointer]
+                - img [ref=e27] [cursor=pointer]
+                - generic [ref=e30]:
+                  - img [ref=e34] [cursor=pointer]
+                  - img [ref=e39] [cursor=pointer]
+              - button "百度一下" [ref=e43] [cursor=pointer]
+      - generic [ref=e45]:
+        - link "百度首页" [ref=e46] [cursor=pointer]:
+          - /url: /
+        - link "设置" [ref=e47] [cursor=pointer]:
+          - /url: javascript:;
+        - link "登录" [ref=e48] [cursor=pointer]:
+          - /url: https://passport.baidu.com/v2/?login&tpl=mn&u=http%3A%2F%2Fwww.baidu.com%2F
+    - generic [ref=e51]:
+      - link [ref=e52] [cursor=pointer]:
+        - /url: https://chat.baidu.com/search?word=playwright&dyTabStr=MTIsMCwzLDEsMiwxMyw3LDYsNSw5&pd=csaitab&setype=csaitab&extParamsJson=%7B%22enter_type%22%3A%22search_a_tab%22%2C%22sa%22%3A%22vs_tab%22%2C%22apagelid%22%3A%2213032909351588789054%22%2C%22ori_lid%22%3A%2213032909351588789054%22%7D
+        - img [ref=e53]
+      - generic [ref=e54]: 网页
+      - link "图片" [ref=e55] [cursor=pointer]:
+        - /url: http://image.baidu.com/i?tn=baiduimage&ps=1&ct=201326592&lm=-1&cl=2&nc=1&ie=utf-8&lid=b4de32010350fb3e&dyTabStr=MTIsMCwzLDEsMiwxMyw3LDYsNSw5&word=playwright
+      - link "资讯" [ref=e56] [cursor=pointer]:
+        - /url: https://www.baidu.com/s?rtt=1&bsst=1&cl=2&tn=news&ie=utf-8&word=playwright
+      - link "视频" [ref=e57] [cursor=pointer]:
+        - /url: /sf/vsearch?pd=video&tn=vsearch&lid=b4de32010350fb3e&ie=utf-8&wd=playwright&rsv_spt=7&rsv_bp=1&f=8&oq=playwright&rsv_pq=b4de32010350fb3e&rsv_t=bd146SlHMNb%2BppIILrT6631%2By2Dlz2SwEVnJTi0%2Fux2VIWVUUcFsbTce%2Bc4
+      - link "笔记" [ref=e58] [cursor=pointer]:
+        - /url: https://www.baidu.com/s?pd=note&rpf=pc&dyTabStr=MTIsMCwzLDEsMiwxMyw3LDYsNSw5&word=playwright
+      - link "地图" [ref=e59] [cursor=pointer]:
+        - /url: https://map.baidu.com/?newmap=1&ie=utf-8&from=pstab&s=s%26wd%3Dplaywright
+      - link "贴吧" [ref=e60] [cursor=pointer]:
+        - /url: http://tieba.baidu.com/f?fr=wwwt&ie=utf-8&dyTabStr=MTIsMCwzLDEsMiwxMyw3LDYsNSw5&kw=playwright
+      - link "文库" [ref=e61] [cursor=pointer]:
+        - /url: http://wenku.baidu.com/search?lm=0&od=0&ie=utf-8&dyTabStr=MTIsMCwzLDEsMiwxMyw3LDYsNSw5&word=playwright
+      - link "更多" [ref=e62] [cursor=pointer]:
+        - /url: http://www.baidu.com/more/
+      - generic [ref=e63] [cursor=pointer]: 搜索工具
+    - generic [ref=e64]:
+      - generic [ref=e65]:
+        - table [ref=e67]:
+          - rowgroup [ref=e68]:
+            - row "相关搜索  playwright翻译成中文  Playwright的安装  playwright离线安装包  playright和selenium区别  playwright 工具介绍  playwright python    换一换 热搜榜 民生榜 财经榜  “一分部署 九分落实” 1 财务造假“不敢不能不想”时代来了 热 2 东方甄选新CEO为何与老将难共存 热 3 为什么外国人越来越爱中国车 4 颜宁：说这话的人多崇洋媚外啊 热 5 投诉后被精准定位 信息怎样泄露的 新 6 换一换主食 全身炎症水平都降低了 新 7 A股前董事长疑涉美国性侵丑闻 热 8 女性多和好友聚会能“续命” 9 高市政府越过“最后一根红线” 热 10 男孩泡温泉被蛇吓应激酒店竟邀再泡 11 黄鳝被喂避孕药是传了30年的谣言 12 5月起这些新规将影响你我生活 新 13 中国迎来身份证集中换证高峰 热 14 东鹏特饮回应“0糖特饮”是商标 新 15 大风、暴雨、强对流三预警齐发 热" [ref=e69]:
+              - cell "相关搜索  playwright翻译成中文  Playwright的安装  playwright离线安装包  playright和selenium区别  playwright 工具介绍  playwright python    换一换 热搜榜 民生榜 财经榜  “一分部署 九分落实” 1 财务造假“不敢不能不想”时代来了 热 2 东方甄选新CEO为何与老将难共存 热 3 为什么外国人越来越爱中国车 4 颜宁：说这话的人多崇洋媚外啊 热 5 投诉后被精准定位 信息怎样泄露的 新 6 换一换主食 全身炎症水平都降低了 新 7 A股前董事长疑涉美国性侵丑闻 热 8 女性多和好友聚会能“续命” 9 高市政府越过“最后一根红线” 热 10 男孩泡温泉被蛇吓应激酒店竟邀再泡 11 黄鳝被喂避孕药是传了30年的谣言 12 5月起这些新规将影响你我生活 新 13 中国迎来身份证集中换证高峰 热 14 东鹏特饮回应“0糖特饮”是商标 新 15 大风、暴雨、强对流三预警齐发 热" [ref=e70]:
+                - generic [ref=e71]:
+                  - generic [ref=e77]:
+                    - generic [ref=e79]: 相关搜索
+                    - generic [ref=e80]:
+                      - link " playwright翻译成中文" [ref=e83] [cursor=pointer]:
+                        - /url: /s?wd=playwright%E7%BF%BB%E8%AF%91%E6%88%90%E4%B8%AD%E6%96%87&usm=3&ie=utf-8&rsv_pq=b4de32010350fb3e&oq=playwright&rsv_t=2c56VPDBbAt7Fk5LcVOn6yWmVVcd3V1FgzVnST19wB2Wv1aoOGhPrLfUeS8&rfqid=b4de32010350fb3e&rsv_dl=0_prs_28616_1&rq=playwright&rsf=101631161
+                        - generic [ref=e84]:
+                          - generic [ref=e85]: 
+                          - generic [ref=e86]: playwright翻译成中文
+                      - link " Playwright的安装" [ref=e89] [cursor=pointer]:
+                        - /url: /s?wd=Playwright%E7%9A%84%E5%AE%89%E8%A3%85&usm=3&ie=utf-8&rsv_pq=b4de32010350fb3e&oq=playwright&rsv_t=2c56VPDBbAt7Fk5LcVOn6yWmVVcd3V1FgzVnST19wB2Wv1aoOGhPrLfUeS8&rfqid=b4de32010350fb3e&rsv_dl=0_prs_28616_2&rq=playwright&rsf=101633301
+                        - generic [ref=e90]:
+                          - generic [ref=e91]: 
+                          - generic [ref=e92]: Playwright的安装
+                      - link " playwright离线安装包" [ref=e95] [cursor=pointer]:
+                        - /url: /s?wd=playwright%E7%A6%BB%E7%BA%BF%E5%AE%89%E8%A3%85%E5%8C%85&usm=3&ie=utf-8&rsv_pq=b4de32010350fb3e&oq=playwright&rsv_t=2c56VPDBbAt7Fk5LcVOn6yWmVVcd3V1FgzVnST19wB2Wv1aoOGhPrLfUeS8&rfqid=b4de32010350fb3e&rsv_dl=0_prs_28616_3&rq=playwright&rsf=100631151
+                        - generic [ref=e96]:
+                          - generic [ref=e97]: 
+                          - generic [ref=e98]: playwright离线安装包
+                      - link " playright和selenium区别" [ref=e101] [cursor=pointer]:
+                        - /url: /s?wd=playright%E5%92%8Cselenium%E5%8C%BA%E5%88%AB&usm=3&ie=utf-8&rsv_pq=b4de32010350fb3e&oq=playwright&rsv_t=2c56VPDBbAt7Fk5LcVOn6yWmVVcd3V1FgzVnST19wB2Wv1aoOGhPrLfUeS8&rfqid=b4de32010350fb3e&rsv_dl=0_prs_28616_4&rq=playwright&rsf=100631101
+                        - generic [ref=e102]:
+                          - generic [ref=e103]: 
+                          - generic [ref=e104]: playright和selenium区别
+                      - link " playwright 工具介绍" [ref=e107] [cursor=pointer]:
+                        - /url: /s?wd=playwright%20%E5%B7%A5%E5%85%B7%E4%BB%8B%E7%BB%8D&usm=3&ie=utf-8&rsv_pq=b4de32010350fb3e&oq=playwright&rsv_t=2c56VPDBbAt7Fk5LcVOn6yWmVVcd3V1FgzVnST19wB2Wv1aoOGhPrLfUeS8&rfqid=b4de32010350fb3e&rsv_dl=0_prs_28616_5&rq=playwright&rsf=100633301
+                        - generic [ref=e108]:
+                          - generic [ref=e109]: 
+                          - generic [ref=e110]: playwright 工具介绍
+                      - link " playwright python" [ref=e113] [cursor=pointer]:
+                        - /url: /s?wd=playwright%20python&usm=3&ie=utf-8&rsv_pq=b4de32010350fb3e&oq=playwright&rsv_t=2c56VPDBbAt7Fk5LcVOn6yWmVVcd3V1FgzVnST19wB2Wv1aoOGhPrLfUeS8&rfqid=b4de32010350fb3e&rsv_dl=0_prs_28616_6&rq=playwright&rsf=100633101
+                        - generic [ref=e114]:
+                          - generic [ref=e115]: 
+                          - generic [ref=e116]: playwright python
+                  - generic [ref=e120]:
+                    - generic "百度热搜" [ref=e121]:
+                      - link " " [ref=e122] [cursor=pointer]:
+                        - /url: https://top.baidu.com/board?platform=pc&sa=pcindex_a_right
+                        - generic [ref=e123]: 
+                        - generic [ref=e124]: 
+                      - link " 换一换" [ref=e126] [cursor=pointer]:
+                        - /url: javascript:void(0);
+                        - generic [ref=e127]: 
+                        - text: 换一换
+                    - generic [ref=e128]:
+                      - generic [ref=e129] [cursor=pointer]: 热搜榜
+                      - generic [ref=e130] [cursor=pointer]: 民生榜
+                      - generic [ref=e131] [cursor=pointer]: 财经榜
+                    - generic [ref=e133]:
+                      - generic [ref=e135]:
+                        - generic [ref=e137]: 
+                        - link "“一分部署 九分落实”" [ref=e138] [cursor=pointer]:
+                          - /url: /s?wd=%E2%80%9C%E4%B8%80%E5%88%86%E9%83%A8%E7%BD%B2%20%E4%B9%9D%E5%88%86%E8%90%BD%E5%AE%9E%E2%80%9D&usm=3&ie=utf-8&rsv_pq=b4de32010350fb3e&oq=playwright&rsv_t=2c56VPDBbAt7Fk5LcVOn6yWmVVcd3V1FgzVnST19wB2Wv1aoOGhPrLfUeS8&rqid=b4de32010350fb3e&rsf=64d36e7870258ff37cff8f1be1e30c63_1_15_1&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                      - generic [ref=e140]:
+                        - generic [ref=e141]: "1"
+                        - link "财务造假“不敢不能不想”时代来了" [ref=e142] [cursor=pointer]:
+                          - /url: /s?wd=%E8%B4%A2%E5%8A%A1%E9%80%A0%E5%81%87%E2%80%9C%E4%B8%8D%E6%95%A2%E4%B8%8D%E8%83%BD%E4%B8%8D%E6%83%B3%E2%80%9D%E6%97%B6%E4%BB%A3%E6%9D%A5%E4%BA%86&usm=3&ie=utf-8&rsv_pq=b4de32010350fb3e&oq=playwright&rsv_t=8e1e6rP%2F4CKi8CTm3raJyPxbKHGpvUsvRuOwIcjD2uzb3jiFKJ4ErT1tbQw&rqid=b4de32010350fb3e&rsf=64d36e7870258ff37cff8f1be1e30c63_1_15_2&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                        - generic [ref=e143]: 热
+                      - generic [ref=e145]:
+                        - generic [ref=e146]: "2"
+                        - link "东方甄选新CEO为何与老将难共存" [ref=e147] [cursor=pointer]:
+                          - /url: /s?wd=%E4%B8%9C%E6%96%B9%E7%94%84%E9%80%89%E6%96%B0CEO%E4%B8%BA%E4%BD%95%E4%B8%8E%E8%80%81%E5%B0%86%E9%9A%BE%E5%85%B1%E5%AD%98&usm=3&ie=utf-8&rsv_pq=b4de32010350fb3e&oq=playwright&rsv_t=8e1e6rP%2F4CKi8CTm3raJyPxbKHGpvUsvRuOwIcjD2uzb3jiFKJ4ErT1tbQw&rqid=b4de32010350fb3e&rsf=64d36e7870258ff37cff8f1be1e30c63_1_15_3&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                        - generic [ref=e148]: 热
+                      - generic [ref=e150]:
+                        - generic [ref=e151]: "3"
+                        - link "为什么外国人越来越爱中国车" [ref=e152] [cursor=pointer]:
+                          - /url: /s?wd=%E4%B8%BA%E4%BB%80%E4%B9%88%E5%A4%96%E5%9B%BD%E4%BA%BA%E8%B6%8A%E6%9D%A5%E8%B6%8A%E7%88%B1%E4%B8%AD%E5%9B%BD%E8%BD%A6&usm=3&ie=utf-8&rsv_pq=b4de32010350fb3e&oq=playwright&rsv_t=8e1e6rP%2F4CKi8CTm3raJyPxbKHGpvUsvRuOwIcjD2uzb3jiFKJ4ErT1tbQw&rqid=b4de32010350fb3e&rsf=64d36e7870258ff37cff8f1be1e30c63_1_15_4&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                      - generic [ref=e154]:
+                        - generic [ref=e155]: "4"
+                        - link "颜宁：说这话的人多崇洋媚外啊" [ref=e156] [cursor=pointer]:
+                          - /url: /s?wd=%E9%A2%9C%E5%AE%81%EF%BC%9A%E8%AF%B4%E8%BF%99%E8%AF%9D%E7%9A%84%E4%BA%BA%E5%A4%9A%E5%B4%87%E6%B4%8B%E5%AA%9A%E5%A4%96%E5%95%8A&usm=3&ie=utf-8&rsv_pq=b4de32010350fb3e&oq=playwright&rsv_t=8e1e6rP%2F4CKi8CTm3raJyPxbKHGpvUsvRuOwIcjD2uzb3jiFKJ4ErT1tbQw&rqid=b4de32010350fb3e&rsf=64d36e7870258ff37cff8f1be1e30c63_1_15_5&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                        - generic [ref=e157]: 热
+                      - generic [ref=e159]:
+                        - generic [ref=e160]: "5"
+                        - link "投诉后被精准定位 信息怎样泄露的" [ref=e161] [cursor=pointer]:
+                          - /url: /s?wd=%E6%8A%95%E8%AF%89%E5%90%8E%E8%A2%AB%E7%B2%BE%E5%87%86%E5%AE%9A%E4%BD%8D%20%E4%BF%A1%E6%81%AF%E6%80%8E%E6%A0%B7%E6%B3%84%E9%9C%B2%E7%9A%84&usm=3&ie=utf-8&rsv_pq=b4de32010350fb3e&oq=playwright&rsv_t=8e1e6rP%2F4CKi8CTm3raJyPxbKHGpvUsvRuOwIcjD2uzb3jiFKJ4ErT1tbQw&rqid=b4de32010350fb3e&rsf=64d36e7870258ff37cff8f1be1e30c63_1_15_6&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                        - generic [ref=e162]: 新
+                      - generic [ref=e164]:
+                        - generic [ref=e165]: "6"
+                        - link "换一换主食 全身炎症水平都降低了" [ref=e166] [cursor=pointer]:
+                          - /url: /s?wd=%E6%8D%A2%E4%B8%80%E6%8D%A2%E4%B8%BB%E9%A3%9F%20%E5%85%A8%E8%BA%AB%E7%82%8E%E7%97%87%E6%B0%B4%E5%B9%B3%E9%83%BD%E9%99%8D%E4%BD%8E%E4%BA%86&usm=3&ie=utf-8&rsv_pq=b4de32010350fb3e&oq=playwright&rsv_t=8e1e6rP%2F4CKi8CTm3raJyPxbKHGpvUsvRuOwIcjD2uzb3jiFKJ4ErT1tbQw&rqid=b4de32010350fb3e&rsf=64d36e7870258ff37cff8f1be1e30c63_1_15_7&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                        - generic [ref=e167]: 新
+                      - generic [ref=e169]:
+                        - generic [ref=e170]: "7"
+                        - link "A股前董事长疑涉美国性侵丑闻" [ref=e171] [cursor=pointer]:
+                          - /url: /s?wd=A%E8%82%A1%E5%89%8D%E8%91%A3%E4%BA%8B%E9%95%BF%E7%96%91%E6%B6%89%E7%BE%8E%E5%9B%BD%E6%80%A7%E4%BE%B5%E4%B8%91%E9%97%BB&usm=3&ie=utf-8&rsv_pq=b4de32010350fb3e&oq=playwright&rsv_t=8e1e6rP%2F4CKi8CTm3raJyPxbKHGpvUsvRuOwIcjD2uzb3jiFKJ4ErT1tbQw&rqid=b4de32010350fb3e&rsf=64d36e7870258ff37cff8f1be1e30c63_1_15_8&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                        - generic [ref=e172]: 热
+                      - generic [ref=e174]:
+                        - generic [ref=e175]: "8"
+                        - link "女性多和好友聚会能“续命”" [ref=e176] [cursor=pointer]:
+                          - /url: /s?wd=%E5%A5%B3%E6%80%A7%E5%A4%9A%E5%92%8C%E5%A5%BD%E5%8F%8B%E8%81%9A%E4%BC%9A%E8%83%BD%E2%80%9C%E7%BB%AD%E5%91%BD%E2%80%9D&usm=3&ie=utf-8&rsv_pq=b4de32010350fb3e&oq=playwright&rsv_t=8e1e6rP%2F4CKi8CTm3raJyPxbKHGpvUsvRuOwIcjD2uzb3jiFKJ4ErT1tbQw&rqid=b4de32010350fb3e&rsf=64d36e7870258ff37cff8f1be1e30c63_1_15_9&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                      - generic [ref=e178]:
+                        - generic [ref=e179]: "9"
+                        - link "高市政府越过“最后一根红线”" [ref=e180] [cursor=pointer]:
+                          - /url: /s?wd=%E9%AB%98%E5%B8%82%E6%94%BF%E5%BA%9C%E8%B6%8A%E8%BF%87%E2%80%9C%E6%9C%80%E5%90%8E%E4%B8%80%E6%A0%B9%E7%BA%A2%E7%BA%BF%E2%80%9D&usm=3&ie=utf-8&rsv_pq=b4de32010350fb3e&oq=playwright&rsv_t=8e1e6rP%2F4CKi8CTm3raJyPxbKHGpvUsvRuOwIcjD2uzb3jiFKJ4ErT1tbQw&rqid=b4de32010350fb3e&rsf=64d36e7870258ff37cff8f1be1e30c63_1_15_10&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                        - generic [ref=e181]: 热
+                      - generic [ref=e183]:
+                        - generic [ref=e184]: "10"
+                        - link "男孩泡温泉被蛇吓应激酒店竟邀再泡" [ref=e185] [cursor=pointer]:
+                          - /url: /s?wd=%E7%94%B7%E5%AD%A9%E6%B3%A1%E6%B8%A9%E6%B3%89%E8%A2%AB%E8%9B%87%E5%90%93%E5%BA%94%E6%BF%80%E9%85%92%E5%BA%97%E7%AB%9F%E9%82%80%E5%86%8D%E6%B3%A1&usm=3&ie=utf-8&rsv_pq=b4de32010350fb3e&oq=playwright&rsv_t=8e1e6rP%2F4CKi8CTm3raJyPxbKHGpvUsvRuOwIcjD2uzb3jiFKJ4ErT1tbQw&rqid=b4de32010350fb3e&rsf=64d36e7870258ff37cff8f1be1e30c63_1_15_11&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                      - generic [ref=e187]:
+                        - generic [ref=e188]: "11"
+                        - link "黄鳝被喂避孕药是传了30年的谣言" [ref=e189] [cursor=pointer]:
+                          - /url: /s?wd=%E9%BB%84%E9%B3%9D%E8%A2%AB%E5%96%82%E9%81%BF%E5%AD%95%E8%8D%AF%E6%98%AF%E4%BC%A0%E4%BA%8630%E5%B9%B4%E7%9A%84%E8%B0%A3%E8%A8%80&usm=3&ie=utf-8&rsv_pq=b4de32010350fb3e&oq=playwright&rsv_t=8e1e6rP%2F4CKi8CTm3raJyPxbKHGpvUsvRuOwIcjD2uzb3jiFKJ4ErT1tbQw&rqid=b4de32010350fb3e&rsf=64d36e7870258ff37cff8f1be1e30c63_1_15_12&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                      - generic [ref=e191]:
+                        - generic [ref=e192]: "12"
+                        - link "5月起这些新规将影响你我生活" [ref=e193] [cursor=pointer]:
+                          - /url: /s?wd=5%E6%9C%88%E8%B5%B7%E8%BF%99%E4%BA%9B%E6%96%B0%E8%A7%84%E5%B0%86%E5%BD%B1%E5%93%8D%E4%BD%A0%E6%88%91%E7%94%9F%E6%B4%BB&usm=3&ie=utf-8&rsv_pq=b4de32010350fb3e&oq=playwright&rsv_t=8e1e6rP%2F4CKi8CTm3raJyPxbKHGpvUsvRuOwIcjD2uzb3jiFKJ4ErT1tbQw&rqid=b4de32010350fb3e&rsf=64d36e7870258ff37cff8f1be1e30c63_1_15_13&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                        - generic [ref=e194]: 新
+                      - generic [ref=e196]:
+                        - generic [ref=e197]: "13"
+                        - link "中国迎来身份证集中换证高峰" [ref=e198] [cursor=pointer]:
+                          - /url: /s?wd=%E4%B8%AD%E5%9B%BD%E8%BF%8E%E6%9D%A5%E8%BA%AB%E4%BB%BD%E8%AF%81%E9%9B%86%E4%B8%AD%E6%8D%A2%E8%AF%81%E9%AB%98%E5%B3%B0&usm=3&ie=utf-8&rsv_pq=b4de32010350fb3e&oq=playwright&rsv_t=8e1e6rP%2F4CKi8CTm3raJyPxbKHGpvUsvRuOwIcjD2uzb3jiFKJ4ErT1tbQw&rqid=b4de32010350fb3e&rsf=64d36e7870258ff37cff8f1be1e30c63_1_15_14&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                        - generic [ref=e199]: 热
+                      - generic [ref=e201]:
+                        - generic [ref=e202]: "14"
+                        - link "东鹏特饮回应“0糖特饮”是商标" [ref=e203] [cursor=pointer]:
+                          - /url: /s?wd=%E4%B8%9C%E9%B9%8F%E7%89%B9%E9%A5%AE%E5%9B%9E%E5%BA%94%E2%80%9C0%E7%B3%96%E7%89%B9%E9%A5%AE%E2%80%9D%E6%98%AF%E5%95%86%E6%A0%87&usm=3&ie=utf-8&rsv_pq=b4de32010350fb3e&oq=playwright&rsv_t=8e1e6rP%2F4CKi8CTm3raJyPxbKHGpvUsvRuOwIcjD2uzb3jiFKJ4ErT1tbQw&rqid=b4de32010350fb3e&rsf=64d36e7870258ff37cff8f1be1e30c63_1_15_15&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                        - generic [ref=e204]: 新
+                      - generic [ref=e206]:
+                        - generic [ref=e207]: "15"
+                        - link "大风、暴雨、强对流三预警齐发" [ref=e208] [cursor=pointer]:
+                          - /url: /s?wd=%E5%A4%A7%E9%A3%8E%E3%80%81%E6%9A%B4%E9%9B%A8%E3%80%81%E5%BC%BA%E5%AF%B9%E6%B5%81%E4%B8%89%E9%A2%84%E8%AD%A6%E9%BD%90%E5%8F%91&usm=3&ie=utf-8&rsv_pq=b4de32010350fb3e&oq=playwright&rsv_t=8e1e6rP%2F4CKi8CTm3raJyPxbKHGpvUsvRuOwIcjD2uzb3jiFKJ4ErT1tbQw&rqid=b4de32010350fb3e&rsf=64d36e7870258ff37cff8f1be1e30c63_16_30_16&rsv_dl=0_right_fyb_pchot_20811&sa=0_right_fyb_pchot_20811
+                        - generic [ref=e209]: 热
+        - generic [ref=e210]:
+          - generic [ref=e211]:
+            - generic [ref=e216]:
+              - link [ref=e217] [cursor=pointer]:
+                - /url: http://www.baidu.com/link?url=HrPhCWTmCbnAlk_BhFfFN-RMC9PS2E14jZBdI1sLp1Ej47yDzr5t1s-XypzozNqucTEJ5jQgB-o9bJ0LQeoDZa
+                - img [ref=e221]
+              - link "playwright - 剧作家 常见释义" [ref=e225] [cursor=pointer]:
+                - /url: http://www.baidu.com/link?url=HrPhCWTmCbnAlk_BhFfFN-RMC9PS2E14jZBdI1sLp1Ej47yDzr5t1s-XypzozNqucTEJ5jQgB-o9bJ0LQeoDZa
+                - generic [ref=e226]: playwright - 剧作家
+                - generic [ref=e227]: 常见释义
+              - generic [ref=e230]:
+                - generic [ref=e231]:
+                  - generic [ref=e233] [cursor=pointer]:
+                    - generic [ref=e234]: 英[ˈpleɪraɪt]
+                    - img [ref=e237]
+                  - img [ref=e245] [cursor=pointer]
+                - generic [ref=e251]:
+                  - generic [ref=e253] [cursor=pointer]:
+                    - generic [ref=e254]: 美[ˈpleɪraɪt]
+                    - img [ref=e257]
+                  - img [ref=e265] [cursor=pointer]
+              - generic [ref=e273]:
+                - generic [ref=e274]: n.
+                - generic [ref=e275]: 剧作家;
+              - generic [ref=e276]:
+                - generic [ref=e277]:
+                  - generic [ref=e278]: 例句
+                  - generic [ref=e279]:
+                    - generic [ref=e280]:
+                      - generic [ref=e281]:
+                        - generic [ref=e282]: David Mamet has long been considered the leading American playwright of his generation.
+                        - img [ref=e287] [cursor=pointer]
+                      - generic [ref=e291]: 长期以来，戴维·马梅特一直被视为同代人中最杰出的美国剧作家。
+                    - generic:
+                      - link:
+                        - /url: http://www.baidu.com/link?url=TiW_0D44Y_lWbupFp8Kys08SvsqtW81mv7DGHJxPbsJ0ex-99tnmFCuKlMFUs-lm_OZFIZn63uYJf59RJ7-0q7gV3xTXt53rZmQXGHpssWm
+                - generic [ref=e294]: 来源于：《柯林斯高阶英汉双解学习词典》
+              - generic [ref=e295]:
+                - generic [ref=e296]: 变形
+                - generic [ref=e298]:
+                  - generic [ref=e299]: 复数
+                  - generic [ref=e301]:
+                    - link "playwrights" [ref=e302] [cursor=pointer]:
+                      - /url: /s?wd=playwrights%E7%BF%BB%E8%AF%91&usm=3&ie=utf-8&rsv_pq=b4de32010350fb3e&oq=playwright&rsv_t=4891k9ykwcT2VvBlC9xCdwsZ1YYZxTsSN4%2BIgy%2FbE3UxJDTlbZQN2%2FQhRG4&sa=re_fy_huisou
+                    - generic [ref=e303]: 
+            - generic [ref=e311]:
+              - generic [ref=e316]:
+                - generic [ref=e317]:
+                  - generic [ref=e318]:
+                    - generic [ref=e320]: 英语单词含义
+                    - text: 
+                  - list [ref=e330]:
+                    - listitem [ref=e331]:
+                      - mark [ref=e332]:
+                        - text: ‌
+                        - strong [ref=e333]: 基本定义
+                        - text: ‌
+                        - mark [ref=e334]: ：playwright 是英语名词，特指
+                        - text: ‌
+                        - strong [ref=e335]: 从事戏剧创作的剧作家
+                        - text: ‌
+                      - text: ，即撰写剧本的人 。‌
+                      - generic [ref=e339] [cursor=pointer]:
+                        - text: "1"
+                        - generic [ref=e340]: 百科
+                    - listitem [ref=e341]:
+                      - mark [ref=e342]:
+                        - text: ‌
+                        - strong [ref=e343]: 发音信息
+                        - text: ‌
+                      - text: ：英式发音为 [ˈpleɪˌraɪt]，美式发音为 [ˈpleɪraɪt]。‌
+                      - generic [ref=e347] [cursor=pointer]:
+                        - text: "1"
+                        - generic [ref=e348]: 百科
+                    - listitem [ref=e349]:
+                      - mark [ref=e350]:
+                        - text: ‌
+                        - strong [ref=e351]: 常见搭配
+                        - text: ‌
+                      - text: ：包括 Irish Playwright（爱尔兰剧作家）、American Playwright（美国剧作家）、esteemed playwright（受仰慕的剧作家）等 。‌
+                      - generic [ref=e355] [cursor=pointer]:
+                        - text: "1"
+                        - generic [ref=e356]: 百科
+                    - listitem [ref=e357]:
+                      - mark [ref=e358]:
+                        - text: ‌
+                        - strong [ref=e359]: 词源背景
+                        - text: ‌
+                      - text: ：该词由"play"（戏剧）和"wright"（制造者、工匠）组合而成，与 shipwright（造船匠）、wheelwright（轮匠）构词法相同 。‌‌
+                      - generic [ref=e363] [cursor=pointer]: "2"
+                - generic [ref=e365]:
+                  - generic [ref=e366]:
+                    - generic [ref=e368]: 自动化测试框架 Playwright
+                    - text: 
+                  - list [ref=e378]:
+                    - listitem [ref=e379]:
+                      - mark [ref=e380]:
+                        - text: ‌
+                        - strong [ref=e381]: 框架概述
+                        - text: ‌
+                        - mark [ref=e382]: ：Playwright 是微软于
+                        - text: ‌
+                        - strong [ref=e383]: 2020 年发布
+                        - text: ‌
+                      - text: 的开源框架，用于对新式 Web 应用进行可靠的端到端测试 。‌‌
+                      - generic [ref=e387] [cursor=pointer]: "3"
+                    - listitem [ref=e388]:
+                      - mark [ref=e389]:
+                        - text: ‌
+                        - strong [ref=e390]: 核心特点
+                        - text: ‌
+                      - text: ：
+                      - list [ref=e391]:
+                        - listitem [ref=e392]:
+                          - mark [ref=e393]:
+                            - text: ‌
+                            - strong [ref=e394]: 跨浏览器支持
+                            - text: ‌
+                          - text: ：适用于 Chromium（Chrome/Edge）、Firefox、WebKit（Safari 引擎）所有现代浏览器引擎 。‌‌
+                          - generic [ref=e398] [cursor=pointer]: "3"
+                        - listitem [ref=e399]:
+                          - mark [ref=e400]:
+                            - text: ‌
+                            - strong [ref=e401]: 多语言 SDK
+                            - text: ‌
+                          - text: ：提供 JavaScript/TypeScript、Python、Java、.NET 多种语言支持，其中 JS/TS + Playwright Test 是最主流组合 。‌‌
+                          - generic [ref=e405] [cursor=pointer]: "4"
+                        - listitem [ref=e406]:
+                          - mark [ref=e407]:
+                            - text: ‌
+                            - strong [ref=e408]: 自动等待机制
+                            - text: ‌
+                          - text: ：实现“自动等待”和“自动重试”，消除人工超时，减少测试不稳定性 。‌‌
+                          - generic [ref=e412] [cursor=pointer]: "3"
+                        - listitem [ref=e413]:
+                          - mark [ref=e414]:
+                            - text: ‌
+                            - strong [ref=e415]: 测试隔离
+                            - text: ‌
+                          - text: ：每个测试在独立的 BrowserContext 中运行，并行执行且互不影响 。‌‌
+                          - generic [ref=e419] [cursor=pointer]: "3"
+                    - listitem [ref=e420]:
+                      - mark [ref=e421]:
+                        - text: ‌
+                        - strong [ref=e422]: 应用场景
+                        - text: ‌
+                      - text: ：
+                      - list [ref=e423]:
+                        - listitem [ref=e424]:
+                          - mark [ref=e425]:
+                            - text: ‌
+                            - strong [ref=e426]: 端到端（E2E）测试
+                            - text: ‌
+                          - text: ：模拟真实用户使用场景，测试网站完整流程 。‌‌
+                          - generic [ref=e430] [cursor=pointer]: "4"
+                        - listitem [ref=e431]:
+                          - mark [ref=e432]:
+                            - text: ‌
+                            - strong [ref=e433]: Web 爬虫和数据抓取
+                            - text: ‌
+                          - text: ：可渲染 JavaScript 动态加载内容，比传统爬虫工具更强大 。‌‌
+                          - generic [ref=e437] [cursor=pointer]: "4"
+                        - listitem [ref=e438]:
+                          - mark [ref=e439]:
+                            - text: ‌
+                            - strong [ref=e440]: 网页自动化
+                            - text: ‌
+                          - text: ：自动完成签到、批量下载、填写表单等重复性操作 。‌‌
+                          - generic [ref=e444] [cursor=pointer]: "4"
+                        - listitem [ref=e445]:
+                          - mark [ref=e446]:
+                            - text: ‌
+                            - strong [ref=e447]: 截图和 PDF 生成
+                            - text: ‌
+                          - text: ：支持网页截图或将内容保存为 PDF 文件 。‌‌
+                          - generic [ref=e451] [cursor=pointer]: "4"
+                    - listitem [ref=e452]:
+                      - mark [ref=e453]:
+                        - text: ‌
+                        - strong [ref=e454]: 开发工具
+                        - text: ‌
+                      - text: ：提供 CLI 命令行工具、Visual Studio Code 扩展、Codegen 测试生成器、UI 模式时间旅行体验、跟踪查看器等 。‌‌
+                      - generic [ref=e458] [cursor=pointer]: "3"
+                - generic [ref=e460]:
+                  - generic [ref=e461]:
+                    - generic [ref=e463]: 两者区分与使用建议
+                    - text: 
+                  - list [ref=e473]:
+                    - listitem [ref=e474]:
+                      - mark [ref=e475]:
+                        - text: ‌
+                        - strong [ref=e476]: 上下文判断
+                        - text: ‌
+                        - mark [ref=e477]: ：在戏剧、文学、艺术相关讨论中指
+                        - text: ‌
+                        - strong [ref=e478]: 剧作家
+                        - text: ‌
+                        - mark [ref=e479]: ；在编程、测试、软件开发相关讨论中指
+                        - text: ‌
+                        - strong [ref=e480]: 自动化框架
+                        - text: ‌
+                      - text: 。‌
+                      - generic [ref=e484] [cursor=pointer]:
+                        - text: "1"
+                        - generic [ref=e485]: 百科
+                      - text: ‌‌
+                      - generic [ref=e489] [cursor=pointer]: "3"
+                    - listitem [ref=e490]:
+                      - mark [ref=e491]:
+                        - text: ‌
+                        - strong [ref=e492]: 大小写习惯
+                        - text: ‌
+                      - text: ：英语单词通常小写"playwright"；自动化框架通常首字母大写"Playwright"，但实际使用中常混用 。‌‌
+                      - generic [ref=e496] [cursor=pointer]: "3"
+                      - text: ‌‌
+                      - generic [ref=e500] [cursor=pointer]: "4"
+                    - listitem [ref=e501]:
+                      - mark [ref=e502]:
+                        - text: ‌
+                        - strong [ref=e503]: 学习资源
+                        - text: ‌
+                      - text: ：
+                      - list [ref=e504]:
+                        - listitem [ref=e505]:
+                          - text: 剧作家含义可参考词典或文学资料 。‌
+                          - generic [ref=e509] [cursor=pointer]:
+                            - text: "1"
+                            - generic [ref=e510]: 百科
+                        - listitem [ref=e511]:
+                          - text: 自动化框架可访问官网文档、菜鸟教程等学习 。‌‌
+                          - generic [ref=e515] [cursor=pointer]: "5"
+              - generic [ref=e522] [cursor=pointer]:
+                - generic [ref=e523]: 展开剩余68%内容
+                - generic [ref=e524]: 
+          - generic [ref=e528]:
+            - heading "...reliable end-to-end testing for modern web apps | Playwright" [level=3] [ref=e531]:
+              - link "...reliable end-to-end testing for modern web apps | Playwright" [ref=e532] [cursor=pointer]:
+                - /url: http://www.baidu.com/link?url=Ju2M0IOBviHQd7ReZIfdHsBNAnHCC2aPo1b_lBmJT9VOllsf9KBDndTqVA3m5HYn
+                - paragraph [ref=e535]:
+                  - generic [ref=e538]:
+                    - text: ...reliable end-to-end testing for modern web apps |
+                    - emphasis [ref=e539]: Playwright
+            - generic [ref=e540]:
+              - generic [ref=e541]: 查看此网页的中文翻译，请点击
+              - link "翻译此页" [ref=e542] [cursor=pointer]:
+                - /url: http://www.baidu.com/link?url=HrPhCWTmCbnAlk_BhFfFNse4LQWWjgbpwshQoW2VEeGCmWH-6dF6AaSrPXNKrkqF9tpuivhlMAZJEF2mC9c85hH33Wm7q8pv8THXI5CQKK9MRPvEHdoyB81GbCaL6Tm66VhCwlkOZMFAcsFhD1PEr5SrPZG_585ArRorqIzJ5ZW
+                - generic [ref=e543]: 翻译此页
+            - generic [ref=e549]:
+              - emphasis [ref=e550]: Playwright
+              - text: waits for elements to be actionable before performing actions. Assertions automatically retry until conditions are met. No artificial timeouts, no flaky tests. Test isolation Each test gets a fresh b
+            - link "Playwright官网" [ref=e555] [cursor=pointer]:
+              - /url: http://www.baidu.com/link?url=Ju2M0IOBviHQd7ReZIfdHsBNAnHCC2aPo1b_lBmJT9VOllsf9KBDndTqVA3m5HYn
+              - generic [ref=e556]: Playwright官网
+              - generic [ref=e558]: 
+          - generic [ref=e560]:
+            - heading "playwright(英语单词) - 百度百科" [level=3] [ref=e561]:
+              - link "playwright(英语单词) - 百度百科" [ref=e562] [cursor=pointer]:
+                - /url: http://www.baidu.com/link?url=TiW_0D44Y_lWbupFp8Kys43iRYwizXWlbDtVM11e_cjLNc40c7HX_N2TXeZq4iC1WJx_KgnQAfcnDOVps4UVba
+                - paragraph [ref=e565]:
+                  - generic [ref=e567]:
+                    - emphasis [ref=e568]: playwright
+                    - text: (英语单词) - 百度百科
+            - generic [ref=e572]:
+              - generic [ref=e578] [cursor=pointer]: 
+              - generic [ref=e580]:
+                - paragraph [ref=e584]:
+                  - generic [ref=e586]:
+                    - emphasis [ref=e587]: playwright
+                    - text: 是英语名词，指从事戏剧创作的剧作家，其美式发音为[ˈpleɪraɪt]，英式发音为[ˈpleɪˌraɪt]。该词特指撰写剧本的人。常见短语搭配包括Irish
+                    - emphasis [ref=e588]: Playwright
+                    - text: （爱尔兰剧作家）等。美国剧作家阿瑟·米勒在创作中提出“master-carpenters”隐喻以构建戏剧结构，其作品...
+                  - generic [ref=e590]:
+                    - link "详情" [ref=e591] [cursor=pointer]:
+                      - /url: http://www.baidu.com/link?url=TiW_0D44Y_lWbupFp8Kys43iRYwizXWlbDtVM11e_cjLNc40c7HX_N2TXeZq4iC1WJx_KgnQAfcnDOVps4UVba
+                    - link "" [ref=e592] [cursor=pointer]:
+                      - /url: http://www.baidu.com/link?url=TiW_0D44Y_lWbupFp8Kys43iRYwizXWlbDtVM11e_cjLNc40c7HX_N2TXeZq4iC1WJx_KgnQAfcnDOVps4UVba
+                      - generic [ref=e593]: 
+                - generic [ref=e596]:
+                  - link "单词用法" [ref=e598] [cursor=pointer]:
+                    - /url: http://www.baidu.com/link?url=d3bxhpNr65F6LdgJPFfemeKrYuYwSmqcJ5XPLHSmAfqsHGm2yAy7C9eIXwkcLJYl3av1UR-JsqXmz0zvNrDiaF-6hFZ86xT3IZGUzZmJaAa
+                    - generic [ref=e599]: 单词用法
+                  - link "短语搭配" [ref=e601] [cursor=pointer]:
+                    - /url: http://www.baidu.com/link?url=d3bxhpNr65F6LdgJPFfemeKrYuYwSmqcJ5XPLHSmAfqsHGm2yAy7C9eIXwkcLJYl3av1UR-JsqXmz0zvNrDia3Fzh44bNWHXH76O0MpjV_O
+                    - generic [ref=e602]: 短语搭配
+                  - link "双语例句" [ref=e604] [cursor=pointer]:
+                    - /url: http://www.baidu.com/link?url=d3bxhpNr65F6LdgJPFfemeKrYuYwSmqcJ5XPLHSmAfqsHGm2yAy7C9eIXwkcLJYl3av1UR-JsqXmz0zvNrDia1-2UkUyBs8zktVjr-8ZAuS
+                    - generic [ref=e605]: 双语例句
+            - generic [ref=e606]:
+              - link "百度百科" [ref=e609] [cursor=pointer]:
+                - /url: http://www.baidu.com/link?url=TiW_0D44Y_lWbupFp8Kys43iRYwizXWlbDtVM11e_cjLNc40c7HX_N2TXeZq4iC1WJx_KgnQAfcnDOVps4UVba
+                - generic [ref=e610]: 百度百科
+              - generic [ref=e612] [cursor=pointer]: 
+          - generic [ref=e614]:
+            - generic [ref=e615]: 大家还在搜
+            - generic [ref=e616]:
+              - link "playwright翻译成中文" [ref=e617] [cursor=pointer]:
+                - /url: /s?wd=playwright%E7%BF%BB%E8%AF%91%E6%88%90%E4%B8%AD%E6%96%87&usm=3&ie=utf-8&rsv_pq=b4de32010350fb3e&oq=playwright&rsv_t=c099LT9JW9hc16eLl%2FK0GT7QDO29hdiSJpjWE5bYAfnVvGgZstc8HZ7oG9I&rsf=101631161&rsv_dl=0_prs_28608_1
+                - generic [ref=e619]: playwright翻译成中文
+              - link "Playwright的安装" [ref=e620] [cursor=pointer]:
+                - /url: /s?wd=Playwright%E7%9A%84%E5%AE%89%E8%A3%85&usm=3&ie=utf-8&rsv_pq=b4de32010350fb3e&oq=playwright&rsv_t=c099LT9JW9hc16eLl%2FK0GT7QDO29hdiSJpjWE5bYAfnVvGgZstc8HZ7oG9I&rsf=101633301&rsv_dl=0_prs_28608_2
+                - generic [ref=e622]: Playwright的安装
+              - link "playwright离线安装包" [ref=e623] [cursor=pointer]:
+                - /url: /s?wd=playwright%E7%A6%BB%E7%BA%BF%E5%AE%89%E8%A3%85%E5%8C%85&usm=3&ie=utf-8&rsv_pq=b4de32010350fb3e&oq=playwright&rsv_t=c099LT9JW9hc16eLl%2FK0GT7QDO29hdiSJpjWE5bYAfnVvGgZstc8HZ7oG9I&rsf=100631151&rsv_dl=0_prs_28608_3
+                - generic [ref=e625]: playwright离线安装包
+              - link "playright和selenium区别" [ref=e626] [cursor=pointer]:
+                - /url: /s?wd=playright%E5%92%8Cselenium%E5%8C%BA%E5%88%AB&usm=3&ie=utf-8&rsv_pq=b4de32010350fb3e&oq=playwright&rsv_t=c099LT9JW9hc16eLl%2FK0GT7QDO29hdiSJpjWE5bYAfnVvGgZstc8HZ7oG9I&rsf=100631101&rsv_dl=0_prs_28608_4
+                - generic [ref=e628]: playright和selenium区别
+              - link "playwright 工具介绍" [ref=e629] [cursor=pointer]:
+                - /url: /s?wd=playwright%20%E5%B7%A5%E5%85%B7%E4%BB%8B%E7%BB%8D&usm=3&ie=utf-8&rsv_pq=b4de32010350fb3e&oq=playwright&rsv_t=c099LT9JW9hc16eLl%2FK0GT7QDO29hdiSJpjWE5bYAfnVvGgZstc8HZ7oG9I&rsf=100633301&rsv_dl=0_prs_28608_5
+                - generic [ref=e631]: playwright 工具介绍
+              - link "playwright python" [ref=e632] [cursor=pointer]:
+                - /url: /s?wd=playwright%20python&usm=3&ie=utf-8&rsv_pq=b4de32010350fb3e&oq=playwright&rsv_t=c099LT9JW9hc16eLl%2FK0GT7QDO29hdiSJpjWE5bYAfnVvGgZstc8HZ7oG9I&rsf=100633101&rsv_dl=0_prs_28608_6
+                - generic [ref=e634]: playwright python
+              - link "playwright智能体" [ref=e635] [cursor=pointer]:
+                - /url: /s?wd=playwright%E6%99%BA%E8%83%BD%E4%BD%93&usm=3&ie=utf-8&rsv_pq=b4de32010350fb3e&oq=playwright&rsv_t=c099LT9JW9hc16eLl%2FK0GT7QDO29hdiSJpjWE5bYAfnVvGgZstc8HZ7oG9I&rsf=100631151&rsv_dl=0_prs_28608_7
+                - generic [ref=e637]: playwright智能体
+              - link "微软Playwright官网" [ref=e638] [cursor=pointer]:
+                - /url: /s?wd=%E5%BE%AE%E8%BD%AFPlaywright%E5%AE%98%E7%BD%91&usm=3&ie=utf-8&rsv_pq=b4de32010350fb3e&oq=playwright&rsv_t=c099LT9JW9hc16eLl%2FK0GT7QDO29hdiSJpjWE5bYAfnVvGgZstc8HZ7oG9I&rsf=100633101&rsv_dl=0_prs_28608_8
+                - generic [ref=e640]: 微软Playwright官网
+          - generic [ref=e641]:
+            - heading "microsoft/playwright - GitHub" [level=3] [ref=e642]:
+              - link "microsoft/playwright - GitHub" [ref=e643] [cursor=pointer]:
+                - /url: http://www.baidu.com/link?url=Ju2M0IOBviHQd7ReZIfdHsBNAnHCC2aPo1b_lBmJT9VfzhBOgDv5raST7FVxXWsfdTO0o29uy8BNHY-7P9mZfa
+                - text: microsoft/
+                - emphasis [ref=e644]: playwright
+                - text: "- GitHub"
+            - paragraph [ref=e645]:
+              - emphasis [ref=e646]: Playwright
+              - text: is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API.
+            - generic [ref=e647]:
+              - generic [ref=e648]:
+                - generic [ref=e649]: 协议：
+                - generic [ref=e650]: Apache License 2.0
+              - generic [ref=e651]:
+                - generic [ref=e652]: 语言：
+                - generic [ref=e653]: TypeScript
+            - generic [ref=e654]:
+              - generic [ref=e655]:
+                - generic [ref=e656]: 最新版本：
+                - generic [ref=e657]: v1.22.2
+              - generic [ref=e658]:
+                - generic [ref=e659]: 官网：
+                - link "https://playwright.dev" [ref=e660] [cursor=pointer]:
+                  - /url: http://www.baidu.com/link?url=cm86NFVommtWUu6FDJF_KDx6qPlFgFebIn25k-73Dte
+            - link "Pull requests" [ref=e662] [cursor=pointer]:
+              - /url: http://www.baidu.com/link?url=BUnQS_GYc3pt_vnvSlnzcsd81rN6ZAyTKCH1HIEICFenYTRzGMtPXI1LwVRyiviyYfEOlPDaFGK9M1wCkGYBZa
+            - link "Issues" [ref=e664] [cursor=pointer]:
+              - /url: http://www.baidu.com/link?url=z5NeST281hgsRfdSN6K_-REL4ayIDRE5pLxmAYpOZNsNgHUYbD7jCvo8Gl7ZE32FQi6dRf2IubKcg-WQ_NrUua
+            - link "Releases" [ref=e666] [cursor=pointer]:
+              - /url: http://www.baidu.com/link?url=oSjhGuE_0XnwXziP9d4EjznZo-dqIiXdnGGe1JEVtLUL99NineDXCWNNAja4xNwbDID4psOImlmaholWVemg__
+            - generic [ref=e667]:
+              - link [ref=e668] [cursor=pointer]:
+                - /url: http://www.baidu.com/link?url=Ju2M0IOBviHQd7ReZIfdHsBNAnHCC2aPo1b_lBmJT9VfzhBOgDv5raST7FVxXWsfdTO0o29uy8BNHY-7P9mZfa
+                - text: https://github.com/microsoft/playwright
+              - generic [ref=e670] [cursor=pointer]: 
+          - generic [ref=e674]:
+            - heading "什么是 Playwright? - Training | Microsoft Learn" [level=3] [ref=e677]:
+              - link "什么是 Playwright? - Training | Microsoft Learn" [ref=e678] [cursor=pointer]:
+                - /url: http://www.baidu.com/link?url=auP_2uEn3suKlbiWYt2vvr_GQL_P7hDYyerT31Zn9RQMjRdHSh0ws3rWavhdZKQXRoox7Ct_Z5god1y9V4deWeq_py7U5RIrGmpg10H_sY-wJdarXUyanuT7w1CeTq1I7GGchjK_Au0SRaps9HketK
+                - paragraph [ref=e681]:
+                  - generic [ref=e684]:
+                    - text: 什么是
+                    - emphasis [ref=e685]: Playwright
+                    - text: "? - Training | Microsoft Learn"
+            - generic [ref=e686]:
+              - link [ref=e688] [cursor=pointer]:
+                - /url: http://www.baidu.com/link?url=auP_2uEn3suKlbiWYt2vvr_GQL_P7hDYyerT31Zn9RQMjRdHSh0ws3rWavhdZKQXRoox7Ct_Z5god1y9V4deWeq_py7U5RIrGmpg10H_sY-wJdarXUyanuT7w1CeTq1I7GGchjK_Au0SRaps9HketK
+              - generic [ref=e693]:
+                - generic [ref=e699]:
+                  - text: 断言
+                  - emphasis [ref=e700]: Playwright
+                  - text: 基于操作验证预期结果的核心。 批注标记测试,以提供添加的上下文来处理故障、焦点、薄弱环节。 使用选项在范围内配置 Browser(项目)或 BrowserContext(上下文)。 页面对象模型通过“对象”表示 UI 组件,并关联测试逻辑以供重复使用 Playwright 核心工具 ...
+                - link "Microsoft" [ref=e705] [cursor=pointer]:
+                  - /url: http://www.baidu.com/link?url=auP_2uEn3suKlbiWYt2vvr_GQL_P7hDYyerT31Zn9RQMjRdHSh0ws3rWavhdZKQXRoox7Ct_Z5god1y9V4deWeq_py7U5RIrGmpg10H_sY-wJdarXUyanuT7w1CeTq1I7GGchjK_Au0SRaps9HketK
+                  - generic [ref=e706]: Microsoft
+                  - generic [ref=e708]: 
+          - generic [ref=e718]:
+            - heading "什麼是劇作家? - Training | Microsoft Learn" [level=3] [ref=e721]:
+              - link "什麼是劇作家? - Training | Microsoft Learn" [ref=e722] [cursor=pointer]:
+                - /url: http://www.baidu.com/link?url=auP_2uEn3suKlbiWYt2vvr_GQL_P7hDYyerT31Zn9RQJN78wRvnIBjh92xHxwOIsy0cc8FHru0-8DQwr2xb4rv7snLbww0k_TU04E9zdXtJSHjZJpGR0bBFKd0SI_S7nSmcjnJsxDM6dlsn8DSPD6_
+                - paragraph [ref=e725]:
+                  - generic [ref=e728]: 什麼是劇作家? - Training | Microsoft Learn
+            - generic [ref=e729]:
+              - link [ref=e731] [cursor=pointer]:
+                - /url: http://www.baidu.com/link?url=auP_2uEn3suKlbiWYt2vvr_GQL_P7hDYyerT31Zn9RQJN78wRvnIBjh92xHxwOIsy0cc8FHru0-8DQwr2xb4rv7snLbww0k_TU04E9zdXtJSHjZJpGR0bBFKd0SI_S7nSmcjnJsxDM6dlsn8DSPD6_
+              - generic [ref=e736]:
+                - generic [ref=e742]:
+                  - text: 劇作家測試
+                  - emphasis [ref=e743]: Playwright
+                  - text: Test Runner 與預設 CLI。 Playwright 延伸模組Visual Studio Code 的 Playwright 延伸模組。 Codegen劇作家測試產生器(用於自動化撰寫)。 UI 模式Playwright 時間移動體驗 (含觀看模式)。 追蹤查看器用於探索已記錄 Playwright 追蹤的圖形化 UI。
+                - link "Microsoft" [ref=e748] [cursor=pointer]:
+                  - /url: http://www.baidu.com/link?url=auP_2uEn3suKlbiWYt2vvr_GQL_P7hDYyerT31Zn9RQJN78wRvnIBjh92xHxwOIsy0cc8FHru0-8DQwr2xb4rv7snLbww0k_TU04E9zdXtJSHjZJpGR0bBFKd0SI_S7nSmcjnJsxDM6dlsn8DSPD6_
+                  - generic [ref=e749]: Microsoft
+                  - generic [ref=e751]: 
+          - generic [ref=e761]:
+            - heading "Playwright 简介 | 菜鸟教程" [level=3] [ref=e764]:
+              - link "Playwright 简介 | 菜鸟教程" [ref=e765] [cursor=pointer]:
+                - /url: http://www.baidu.com/link?url=Ju2M0IOBviHQd7ReZIfdHsBNAnHCC2aPo1b_lBmJT9V3UhdAPh605ExIBJdtwqgepYCLfNvMWyqiEsDNw7uVIF_-JxzH4a_9WGrOnL4Th5i
+                - paragraph [ref=e768]:
+                  - generic [ref=e771]:
+                    - emphasis [ref=e772]: Playwright
+                    - text: 简介 | 菜鸟教程
+            - generic [ref=e773]:
+              - link [ref=e775] [cursor=pointer]:
+                - /url: http://www.baidu.com/link?url=Ju2M0IOBviHQd7ReZIfdHsBNAnHCC2aPo1b_lBmJT9V3UhdAPh605ExIBJdtwqgepYCLfNvMWyqiEsDNw7uVIF_-JxzH4a_9WGrOnL4Th5i
+              - generic [ref=e780]:
+                - generic [ref=e786]:
+                  - emphasis [ref=e787]: Playwright
+                  - text: 是一个用于 Web 自动化和端到端测试的开源框架。 简单来说,它就是一个可以帮你通过编程来控制浏览器的工具,我们可以把它想象成一个"虚拟用户",它能像人一样在网页上进行各种操作,比如:点击按钮、填写表单、导航到不同的页面、截图和保存网页内容。
+                - link "www.runoob.com/playwrigh..." [ref=e792] [cursor=pointer]:
+                  - /url: http://www.baidu.com/link?url=Ju2M0IOBviHQd7ReZIfdHsBNAnHCC2aPo1b_lBmJT9V3UhdAPh605ExIBJdtwqgepYCLfNvMWyqiEsDNw7uVIF_-JxzH4a_9WGrOnL4Th5i
+                  - generic [ref=e793]: www.runoob.com/playwrigh...
+                  - generic [ref=e795]: 
+          - generic [ref=e799]:
+            - heading "探索Playwright:一种新型的浏览器自动化工具-腾讯云开发者社区..." [level=3] [ref=e802]:
+              - link "探索Playwright:一种新型的浏览器自动化工具-腾讯云开发者社区..." [ref=e803] [cursor=pointer]:
+                - /url: http://www.baidu.com/link?url=XtaYWI_VeLfksEuIBrM_iILs-yBz-0oys0Cl82MUPt1pInPLXgft_N88iN2nxPE61ngC-PReg62kCgDP5Ay89a
+                - paragraph [ref=e806]:
+                  - generic [ref=e809]:
+                    - text: 探索
+                    - emphasis [ref=e810]: Playwright
+                    - text: :一种新型的浏览器自动化工具-腾讯云开发者社区...
+            - generic [ref=e816]:
+              - text: "自动化表单填充和提交:"
+              - emphasis [ref=e817]: Playwright
+              - text: 可以模拟用户的各种操作,例如输入文本、选择下拉菜单选项、点击按钮等。 模拟移动设备:Playwright 可以模拟各种类型和尺寸的移动设备,包括模拟触摸事件、屏幕旋转等。 支持测试网络不稳定和离线场景:Playwright 可以模拟网络状况,例如离线、低速连接、丢包等。
+            - link "腾讯云计算" [ref=e822] [cursor=pointer]:
+              - /url: http://www.baidu.com/link?url=XtaYWI_VeLfksEuIBrM_iILs-yBz-0oys0Cl82MUPt1pInPLXgft_N88iN2nxPE61ngC-PReg62kCgDP5Ay89a
+              - generic [ref=e823]: 腾讯云计算
+              - generic [ref=e825]: 
+          - generic [ref=e835]:
+            - heading "Playwright已经是目前最好的测试自动化工具了吗? - 知乎" [level=3] [ref=e838]:
+              - link "Playwright已经是目前最好的测试自动化工具了吗? - 知乎" [ref=e839] [cursor=pointer]:
+                - /url: http://www.baidu.com/link?url=cm86NFVommtWUu6FDJF_K0uCEW3jqDTxrFoJ5X8KlhbeFBRzXWZjQRvpijHqRxXP
+                - paragraph [ref=e842]:
+                  - generic [ref=e845]:
+                    - emphasis [ref=e846]: Playwright
+                    - text: 已经是目前最好的测试自动化工具了吗? - 知乎
+            - generic [ref=e851]:
+              - text: 2023年7月24日
+              - generic [ref=e852]:
+                - text: 总的来说,
+                - emphasis [ref=e853]: Playwright
+                - text: "是一个强大而灵活的工具,可以帮助QA工程师简化测试过程,并使得web应用程序在所有主要的浏览器和平台上完美地运行。 为了总结Playwright官方网站上强调的突出功能,我们可以列出它们并逐一聊聊: ● 跨浏览器、跨平台和跨语言支持(Any browser • Any platform • One API) ..."
+            - generic [ref=e854]:
+              - link [ref=e856] [cursor=pointer]:
+                - /url: http://www.baidu.com/link?url=cm86NFVommtWUu6FDJF_K0uCEW3jqDTxrFoJ5X8KlhbeFBRzXWZjQRvpijHqRxXP
+              - link [ref=e860] [cursor=pointer]:
+                - /url: http://www.baidu.com/link?url=cm86NFVommtWUu6FDJF_K0uCEW3jqDTxrFoJ5X8KlhbeFBRzXWZjQRvpijHqRxXP
+              - link [ref=e864] [cursor=pointer]:
+                - /url: http://www.baidu.com/link?url=cm86NFVommtWUu6FDJF_K0uCEW3jqDTxrFoJ5X8KlhbeFBRzXWZjQRvpijHqRxXP
+              - link "4" [ref=e868] [cursor=pointer]:
+                - /url: http://www.baidu.com/link?url=cm86NFVommtWUu6FDJF_K0uCEW3jqDTxrFoJ5X8KlhbeFBRzXWZjQRvpijHqRxXP
+                - generic [ref=e871]:
+                  - generic [ref=e872]: 
+                  - text: "4"
+            - link "头像 知乎" [ref=e877] [cursor=pointer]:
+              - /url: http://www.baidu.com/link?url=cm86NFVommtWUu6FDJF_K0uCEW3jqDTxrFoJ5X8KlhbeFBRzXWZjQRvpijHqRxXP
+              - img "头像" [ref=e880]
+              - generic [ref=e881]: 知乎
+              - generic [ref=e883]: 
+        - generic [ref=e886]:
+          - generic [ref=e887]: 相关搜索
+          - table [ref=e888]:
+            - rowgroup [ref=e889]:
+              - row "Playwright的安装 playwright翻译成中文" [ref=e890]:
+                - cell "Playwright的安装" [ref=e891]:
+                  - link "Playwright的安装" [ref=e892] [cursor=pointer]:
+                    - /url: /s?wd=Playwright%E7%9A%84%E5%AE%89%E8%A3%85&rsf=101633301&rsp=0&f=1&rs_src=0&rsv_pq=b4de32010350fb3e&rsv_t=bd146SlHMNb%2BppIILrT6631%2By2Dlz2SwEVnJTi0%2Fux2VIWVUUcFsbTce%2Bc4&rsv_dl=brs_28338_1
+                    - generic [ref=e894]: Playwright的安装
+                - cell "playwright翻译成中文" [ref=e895]:
+                  - link "playwright翻译成中文" [ref=e896] [cursor=pointer]:
+                    - /url: /s?wd=playwright%E7%BF%BB%E8%AF%91%E6%88%90%E4%B8%AD%E6%96%87&rsf=101631161&rsp=1&f=1&rs_src=0&rsv_pq=b4de32010350fb3e&rsv_t=bd146SlHMNb%2BppIILrT6631%2By2Dlz2SwEVnJTi0%2Fux2VIWVUUcFsbTce%2Bc4&rsv_dl=brs_28338_2
+                    - generic [ref=e898]: playwright翻译成中文
+              - row "playwright离线安装包 playwrite官网" [ref=e899]:
+                - cell "playwright离线安装包" [ref=e900]:
+                  - link "playwright离线安装包" [ref=e901] [cursor=pointer]:
+                    - /url: /s?wd=playwright%E7%A6%BB%E7%BA%BF%E5%AE%89%E8%A3%85%E5%8C%85&rsf=101631151&rsp=2&f=1&rs_src=0&rsv_pq=b4de32010350fb3e&rsv_t=bd146SlHMNb%2BppIILrT6631%2By2Dlz2SwEVnJTi0%2Fux2VIWVUUcFsbTce%2Bc4&rsv_dl=brs_28338_3
+                    - generic [ref=e903]: playwright离线安装包
+                - cell "playwrite官网" [ref=e904]:
+                  - link "playwrite官网" [ref=e905] [cursor=pointer]:
+                    - /url: /s?wd=playwrite%E5%AE%98%E7%BD%91&rsf=100633101&rsp=3&f=1&rs_src=0&rsv_pq=b4de32010350fb3e&rsv_t=bd146SlHMNb%2BppIILrT6631%2By2Dlz2SwEVnJTi0%2Fux2VIWVUUcFsbTce%2Bc4&rsv_dl=brs_28338_4
+                    - generic [ref=e907]: playwrite官网
+              - row "playwright框架 PlaywrightPython" [ref=e908]:
+                - cell "playwright框架" [ref=e909]:
+                  - link "playwright框架" [ref=e910] [cursor=pointer]:
+                    - /url: /s?wd=playwright%E6%A1%86%E6%9E%B6&rsf=100631161&rsp=4&f=1&rs_src=0&rsv_pq=b4de32010350fb3e&rsv_t=bd146SlHMNb%2BppIILrT6631%2By2Dlz2SwEVnJTi0%2Fux2VIWVUUcFsbTce%2Bc4&rsv_dl=brs_28338_5
+                    - generic [ref=e912]: playwright框架
+                - cell "PlaywrightPython" [ref=e913]:
+                  - link "PlaywrightPython" [ref=e914] [cursor=pointer]:
+                    - /url: /s?wd=PlaywrightPython&rsf=100631151&rsp=5&f=1&rs_src=0&rsv_pq=b4de32010350fb3e&rsv_t=bd146SlHMNb%2BppIILrT6631%2By2Dlz2SwEVnJTi0%2Fux2VIWVUUcFsbTce%2Bc4&rsv_dl=brs_28338_6
+                    - generic [ref=e916]: PlaywrightPython
+              - row "playWright怎么读 小红书playwright博主" [ref=e917]:
+                - cell "playWright怎么读" [ref=e918]:
+                  - link "playWright怎么读" [ref=e919] [cursor=pointer]:
+                    - /url: /s?wd=playWright%E6%80%8E%E4%B9%88%E8%AF%BB&rsf=100631161&rsp=6&f=1&rs_src=0&rsv_pq=b4de32010350fb3e&rsv_t=bd146SlHMNb%2BppIILrT6631%2By2Dlz2SwEVnJTi0%2Fux2VIWVUUcFsbTce%2Bc4&rsv_dl=brs_28338_7
+                    - generic [ref=e921]: playWright怎么读
+                - cell "小红书playwright博主" [ref=e922]:
+                  - link "小红书playwright博主" [ref=e923] [cursor=pointer]:
+                    - /url: /s?wd=%E5%B0%8F%E7%BA%A2%E4%B9%A6playwright%E5%8D%9A%E4%B8%BB&rsf=100631151&rsp=7&f=1&rs_src=0&rsv_pq=b4de32010350fb3e&rsv_t=bd146SlHMNb%2BppIILrT6631%2By2Dlz2SwEVnJTi0%2Fux2VIWVUUcFsbTce%2Bc4&rsv_dl=brs_28338_8
+                    - generic [ref=e925]: 小红书playwright博主
+              - row "playwright安装python playright和selenium区别" [ref=e926]:
+                - cell "playwright安装python" [ref=e927]:
+                  - link "playwright安装python" [ref=e928] [cursor=pointer]:
+                    - /url: /s?wd=playwright%E5%AE%89%E8%A3%85python&rsf=100631151&rsp=8&f=1&rs_src=0&rsv_pq=b4de32010350fb3e&rsv_t=bd146SlHMNb%2BppIILrT6631%2By2Dlz2SwEVnJTi0%2Fux2VIWVUUcFsbTce%2Bc4&rsv_dl=brs_28338_9
+                    - generic [ref=e930]: playwright安装python
+                - cell "playright和selenium区别" [ref=e931]:
+                  - link "playright和selenium区别" [ref=e932] [cursor=pointer]:
+                    - /url: /s?wd=playright%E5%92%8Cselenium%E5%8C%BA%E5%88%AB&rsf=100631101&rsp=9&f=1&rs_src=0&rsv_pq=b4de32010350fb3e&rsv_t=bd146SlHMNb%2BppIILrT6631%2By2Dlz2SwEVnJTi0%2Fux2VIWVUUcFsbTce%2Bc4&rsv_dl=brs_28338_10
+                    - generic [ref=e934]: playright和selenium区别
+      - generic [ref=e937]:
+        - link "上一页":
+          - /url: ""
+          - img "上一页"
+        - strong [ref=e938]:
+          - generic [ref=e939]: "1"
+        - link "2" [ref=e940] [cursor=pointer]:
+          - /url: /s?wd=playwright&pn=10&oq=playwright&ie=utf-8&usm=3&rsv_pq=b4de32010350fb3e&rsv_t=bd146SlHMNb%2BppIILrT6631%2By2Dlz2SwEVnJTi0%2Fux2VIWVUUcFsbTce%2Bc4&topic_pn=
+          - generic [ref=e941]: "2"
+        - link "3" [ref=e942] [cursor=pointer]:
+          - /url: /s?wd=playwright&pn=20&oq=playwright&ie=utf-8&usm=3&rsv_pq=b4de32010350fb3e&rsv_t=bd146SlHMNb%2BppIILrT6631%2By2Dlz2SwEVnJTi0%2Fux2VIWVUUcFsbTce%2Bc4&topic_pn=
+          - generic [ref=e943]: "3"
+        - link "4" [ref=e944] [cursor=pointer]:
+          - /url: /s?wd=playwright&pn=30&oq=playwright&ie=utf-8&usm=3&rsv_pq=b4de32010350fb3e&rsv_t=bd146SlHMNb%2BppIILrT6631%2By2Dlz2SwEVnJTi0%2Fux2VIWVUUcFsbTce%2Bc4&topic_pn=
+          - generic [ref=e945]: "4"
+        - link "5" [ref=e946] [cursor=pointer]:
+          - /url: /s?wd=playwright&pn=40&oq=playwright&ie=utf-8&usm=3&rsv_pq=b4de32010350fb3e&rsv_t=bd146SlHMNb%2BppIILrT6631%2By2Dlz2SwEVnJTi0%2Fux2VIWVUUcFsbTce%2Bc4&topic_pn=
+          - generic [ref=e947]: "5"
+        - link "6" [ref=e948] [cursor=pointer]:
+          - /url: /s?wd=playwright&pn=50&oq=playwright&ie=utf-8&usm=3&rsv_pq=b4de32010350fb3e&rsv_t=bd146SlHMNb%2BppIILrT6631%2By2Dlz2SwEVnJTi0%2Fux2VIWVUUcFsbTce%2Bc4&topic_pn=
+          - generic [ref=e949]: "6"
+        - link "7" [ref=e950] [cursor=pointer]:
+          - /url: /s?wd=playwright&pn=60&oq=playwright&ie=utf-8&usm=3&rsv_pq=b4de32010350fb3e&rsv_t=bd146SlHMNb%2BppIILrT6631%2By2Dlz2SwEVnJTi0%2Fux2VIWVUUcFsbTce%2Bc4&topic_pn=
+          - generic [ref=e951]: "7"
+        - link "8" [ref=e952] [cursor=pointer]:
+          - /url: /s?wd=playwright&pn=70&oq=playwright&ie=utf-8&usm=3&rsv_pq=b4de32010350fb3e&rsv_t=bd146SlHMNb%2BppIILrT6631%2By2Dlz2SwEVnJTi0%2Fux2VIWVUUcFsbTce%2Bc4&topic_pn=
+          - generic [ref=e953]: "8"
+        - link "9" [ref=e954] [cursor=pointer]:
+          - /url: /s?wd=playwright&pn=80&oq=playwright&ie=utf-8&usm=3&rsv_pq=b4de32010350fb3e&rsv_t=bd146SlHMNb%2BppIILrT6631%2By2Dlz2SwEVnJTi0%2Fux2VIWVUUcFsbTce%2Bc4&topic_pn=
+          - generic [ref=e955]: "9"
+        - link "10" [ref=e956] [cursor=pointer]:
+          - /url: /s?wd=playwright&pn=90&oq=playwright&ie=utf-8&usm=3&rsv_pq=b4de32010350fb3e&rsv_t=bd146SlHMNb%2BppIILrT6631%2By2Dlz2SwEVnJTi0%2Fux2VIWVUUcFsbTce%2Bc4&topic_pn=
+          - generic [ref=e957]: "10"
+        - link "下一页" [ref=e958] [cursor=pointer]:
+          - /url: /s?wd=playwright&pn=10&oq=playwright&ie=utf-8&usm=3&rsv_pq=b4de32010350fb3e&rsv_t=bd146SlHMNb%2BppIILrT6631%2By2Dlz2SwEVnJTi0%2Fux2VIWVUUcFsbTce%2Bc4&topic_pn=&rsv_page=1
+          - img "下一页" [ref=e959]
+      - generic [ref=e962]:
+        - link "帮助" [ref=e963] [cursor=pointer]:
+          - /url: https://help.baidu.com/question?prod_id=1
+        - link "举报" [ref=e964] [cursor=pointer]:
+          - /url: https://help.baidu.com/jubao?source=search
+        - link "用户反馈" [ref=e965] [cursor=pointer]:
+          - /url: javascript:;
+        - link "企业推广" [ref=e966] [cursor=pointer]:
+          - /url: https://e.baidu.com/lp/search/?refer=1298

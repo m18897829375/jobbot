@@ -1,0 +1,35 @@
+[project]
+name = "backend"
+version = "0.1.0"
+description = "JobBot backend service"
+requires-python = ">=3.12"
+
+# ---------- Ruff (代码风格 & 基础 lint) ----------
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = [
+    "E",   # pycodestyle errors
+    "F",   # pyflakes
+    "I",   # isort
+    "N",   # pep8-naming
+    "W",   # pycodestyle warnings
+    "UP",  # pyupgrade
+]
+
+# ---------- mypy (静态类型检查) ----------
+[tool.mypy]
+python_version = "3.12"
+strict = true
+# 如果你觉得 strict 太严，可改为 false 并逐项开启
+
+# ---------- Bandit (安全扫描) ----------
+[tool.bandit]
+exclude_dirs = ["tests"]
+
+# ---------- pytest ----------
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-v --tb=short"
