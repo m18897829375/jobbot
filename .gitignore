@@ -1,0 +1,9 @@
+code_harness/runs/
+.codebuddy/
+.claude/
+.env
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+dist/
